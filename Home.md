@@ -28,7 +28,7 @@ In general, those are the three types of interviews you'll undergo when you are 
 [Angular 2 Interview Questions](https://www.algrim.co/posts/100-angular-2-interview-questions)
 [Angular JS Interview Questions](https://www.algrim.co/posts/94-50-angularjs-interview-questions-answers-to-get-you-hired)
 [Business Analyst Interview Questions](https://www.algrim.co/posts/99-business-analyst-interview-questions)
-[How To Answer "What Makes You Unique"](https://www.algrim.co/posts/168-what-makes-you-unique)
+[Tell Us What Makes You Unique](https://www.algrim.co/posts/168-what-makes-you-unique)
 [Spring Boot Interview Questions](https://www.algrim.co/posts/101-spring-boot-interview-questions)
 
 
